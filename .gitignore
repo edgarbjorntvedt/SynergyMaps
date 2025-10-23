@@ -1,0 +1,39 @@
+# SynergyMaps - Git Ignore
+
+# Faktiske team-data (ikke commit personlige data)
+/data/
+/profiles/
+/output/
+*.pdf
+
+# Unntatt: templates skal committes
+!/templates/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
