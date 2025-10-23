@@ -35,7 +35,15 @@ cp -r templates/utviklingsteam/ mitt-team/
 ```
 
 ### 2. Legg inn fødselsdata
-TODO
+
+Rediger `mitt-team/data/team-members.md` og fyll inn:
+
+- Navn og rolle for hvert teammedlem
+- Fødselsdato (DD.MM.ÅÅÅÅ)
+- Fødselstid (HH:MM) og tidssone
+- Fødested (by, land)
+
+**Viktig:** Innhent samtykke før du samler fødselsdata!
 
 ### 3. Generer profiler
 
@@ -43,13 +51,35 @@ Følg guiden i `docs/guide.md` for å generere horoskopprofiler med Claude Code 
 
 ### 4. Eksporter til PDF
 
-```bash
-# Generer PDF fra alle profiler
-./generate-pdf.sh
-```
+Be Claude Code om å generere PDF fra alle profiler i `profiles/`.
 
 ## Prosjektstruktur
-TODO
+
+```
+SynergyMaps/
+├── templates/              # Maler for ulike team-typer
+│   └── utviklingsteam/     # Template for software teams
+│       ├── data/           # team-members.md (template)
+│       ├── profiles/       # 00-innledning.md (intro)
+│       └── docs/           # profil-mal.md, team-prompts.md
+│
+├── docs/                   # Hovedokumentasjon
+│   ├── guide.md            # Kom i gang-guide
+│   ├── installation.md     # Installasjon av verktøy
+│   ├── interpretation.md   # Tolkningsveiledning
+│   └── astrology-basics.md # Grunnleggende astrologi
+│
+└── README.md, CLAUDE.md, .gitignore
+
+mitt-team/  (når du kopierer template)
+├── data/                   # Dine faktiske team-data (IKKE I GIT)
+├── profiles/               # Genererte profiler (IKKE I GIT)
+├── output/                 # Genererte PDFer (IKKE I GIT)
+└── docs/                   # Fra template
+```
+
+**Committes til git:** `templates/`, `docs/`, README.md, CLAUDE.md
+**Ekskludert fra git:** `*/data/`, `*/profiles/`, `*/output/` (personlige data)
 
 ## Installasjon av verktøy
 
@@ -64,8 +94,8 @@ Se [docs/installation.md](docs/installation.md) for detaljert veiledning om:
 
 **VIKTIG:** SynergyMaps er designet for å holde faktiske persondata utenfor git-repositoryet.
 
-- `templates/` - Committes til git (ingen personlige data)
-- `data/`, `profiles/`, `output/` - Ekskludert fra git (personlige data)
+- `templates/` og `docs/` - Committes til git (ingen personlige data)
+- `mitt-team/data/`, `mitt-team/profiles/`, `mitt-team/output/` - Ekskludert fra git (personlige data)
 - Innhent alltid samtykke før du samler fødselsdata
 - Del aldri profiler uten tillatelse fra personen
 

@@ -22,15 +22,20 @@ Du trenger:
 - pandoc (for PDF-generering)
 - wkhtmltopdf (for PDF-generering)
 
-## Steg 2: Velg en mal
+## Steg 2: Kopier template
 
-SynergyMaps kommer med flere ferdiglagde maler:
+Kopier template-mappen til ditt team-prosjekt:
 
-`TODO`
+```bash
+cp -r templates/utviklingsteam/ mitt-team/
+cd mitt-team/
+```
 
-Kopier malen som passer best:
-
-`TODO`
+Nå har du:
+- `data/team-members.md` - Fyll ut fødselsdata
+- `profiles/00-innledning.md` - Innledning til rapporten
+- `docs/profil-mal.md` - Mal for profiler
+- `docs/team-prompts.md` - Prompts for generering
 
 ## Steg 3: Samle fødselsdata
 
@@ -49,7 +54,7 @@ For hver person trenger du:
 
 ## Steg 4: Fyll ut team-members.md
 
-Rediger `data/team-members.md` og fyll ut for hvert teammedlem:
+Rediger `mitt-team/data/team-members.md` og fyll ut for hvert teammedlem:
 
 ```markdown
 ## Person 1 - Tech Lead
@@ -74,12 +79,13 @@ Rediger `data/team-members.md` og fyll ut for hvert teammedlem:
 
 ### Enkel arbeidsflyt
 
-1. Åpne `data/team-members.md`
-2. Finn seksjonen for personen du vil generere profil for
-3. Kjør `/clear` i Claude Code (viktig for unik profil!)
-4. Kopier persondata inn i Claude Code
-4. Kopier prompten `docs/team-prompts.md` inn i Claude Code
-6. Claude Code vil:
+1. Naviger til team-katalogen: `cd mitt-team/`
+2. Åpne `data/team-members.md`
+3. Finn seksjonen for personen du vil generere profil for
+4. Kjør `/clear` i Claude Code (viktig for unik profil!)
+5. Kopier persondata inn i Claude Code
+6. Kopier prompten fra `docs/team-prompts.md` inn i Claude Code
+7. Claude Code vil:
    - Beregne horoskop med Swiss Ephemeris MCP-verktøyet
    - Generere profilen basert på `docs/profil-mal.md`
    - Lagre til `profiles/[fornavn-etternavn].md`
@@ -113,34 +119,21 @@ Jeg trenger en detaljert horoskopprofil for et utviklingsteam-medlem.
 
 ## Steg 6: Lag innledning
 
-Få  Claude til å oppdatere `profiles/00-innledning.md` basert på `data/team-members.md`
-eller få Claude til å lage hele innledningen på nytt basert på `/profiles/` innholdet.
+Få Claude til å oppdatere `mitt-team/profiles/00-innledning.md` basert på teammedlemmene i `data/team-members.md`.
 
 
 ## Steg 7: Generer PDF
 
-Bruk det inkluderte scriptet:
+Be Claude Code om å generere PDF:
 
-```bash
-# Fra prosjektmappen
-./generate-pdf.sh
+```
+Generer PDF fra alle profiler i profiles/ og lagre til output/
 ```
 
-Eller manuelt:
-
-```bash
-OUTPUT_FILE="team-profiles-$(date +%Y%m%d).pdf"
-
-(
-  cd profiles
-  for f in *.md; do
-    cat "$f"
-    echo -e "\n<div style='page-break-after: always;'></div>\n"
-  done
-) | pandoc -o "$OUTPUT_FILE" --pdf-engine=wkhtmltopdf
-
-echo "Generert: $OUTPUT_FILE"
-```
+Claude vil:
+- Samle alle `.md` filer fra `profiles/`
+- Bruke pandoc/wkhtmltopdf
+- Generere `output/team-profiles-YYYYMMDD.pdf`
 
 ## Steg 8: Relasjonelle analyser (valgfritt)
 
@@ -156,7 +149,7 @@ Se [interpretation.md](interpretation.md) for veiledning om:
 **Personvern:**
 - Del aldri profiler uten samtykke
 - Hvis du deler prosjektet på git: Kun commit templates, IKKE faktiske data
-- `.gitignore` er satt opp til å ekskludere `data/`, `profiles/`, `output/`
+- `.gitignore` er satt opp til å ekskludere alle `data/`, `profiles/`, `output/` mapper
 
 ## Arbeidsflyt-diagram
 
