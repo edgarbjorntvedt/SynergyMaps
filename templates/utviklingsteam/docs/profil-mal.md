@@ -8,7 +8,7 @@ Bruk denne malen når du skal lage nye horoskopprofiler for teammedlemmer.
 
 # [Navn] - [Rolle]
 
-**Fødselsdato:** [Dag. måned år, kl. HH:MM (tidssone hvis relevant)]
+**Fødselsdato:** [Dag. måned år, kl. HH:MM ( + tidssone informasjon)]
 **Fødested:** [By/Sykehus]
 
 ---

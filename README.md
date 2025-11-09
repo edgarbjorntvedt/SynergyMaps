@@ -1,13 +1,15 @@
 # SynergyMaps - Astrologisk Teamanalyse
 
-> Et fleksibelt rammeverk for å lage dyptgående horoskopiske analyser og personlighetsprofiler for team, familier og grupper.
+> Et fleksibelt rammeverk for å lage dyptgående horoskopiske analyser for team, familier og grupper.
 
 ## Hva er SynergyMaps?
 
-SynergyMaps er en generaliserbar mal for å lage strukturerte astrologiske analyser av grupper av mennesker. Basert på eksakte fødselsdata (dato, tid og sted) kan du:
+SynergyMaps er en generaliserbar mal for å lage strukturerte astrologiske analyser av grupper og team. Basert på 
+eksakte 
+fødselsdata (dato, tid og sted) kan du:
 
 - Generere dyptgående personlighetsprofiler
-- Analysere relasjonsdynamikk mellom medlemmer
+- Analysere relasjonsdynamikk
 - Forstå teamsynergier og utfordringer
 - Skape dokumentasjon som støtter samarbeid og selvforståelse
 
@@ -30,13 +32,13 @@ SynergyMaps kan brukes til ulike typer grupper:
 # Se tilgjengelige maler
 ls templates/
 
-# Kopier en mal til ditt prosjekt
-cp -r templates/utviklingsteam/ mitt-team/
+# Kopier en mal til teams/ mappen
+cp -r templates/utviklingsteam/ teams/mitt-team/
 ```
 
 ### 2. Legg inn fødselsdata
 
-Rediger `mitt-team/data/team-members.md` og fyll inn:
+Rediger `teams/mitt-team/data/team-members.md` og fyll inn:
 
 - Navn og rolle for hvert teammedlem
 - Fødselsdato (DD.MM.ÅÅÅÅ)
@@ -69,17 +71,18 @@ SynergyMaps/
 │   ├── interpretation.md   # Tolkningsveiledning
 │   └── astrology-basics.md # Grunnleggende astrologi
 │
+├── teams/                  # IKKE I GIT - dine team-prosjekter
+│   └── mitt-team/          # Eksempel på team (lages av deg)
+│       ├── data/           # Faktiske team-data
+│       ├── profiles/       # Genererte profiler
+│       ├── output/         # Genererte PDFer
+│       └── docs/           # Fra template
+│
 └── README.md, CLAUDE.md, .gitignore
-
-mitt-team/  (når du kopierer template)
-├── data/                   # Dine faktiske team-data (IKKE I GIT)
-├── profiles/               # Genererte profiler (IKKE I GIT)
-├── output/                 # Genererte PDFer (IKKE I GIT)
-└── docs/                   # Fra template
 ```
 
 **Committes til git:** `templates/`, `docs/`, README.md, CLAUDE.md
-**Ekskludert fra git:** `*/data/`, `*/profiles/`, `*/output/` (personlige data)
+**Ekskludert fra git:** `teams/` (personlige data)
 
 ## Installasjon av verktøy
 
@@ -95,7 +98,7 @@ Se [docs/installation.md](docs/installation.md) for detaljert veiledning om:
 **VIKTIG:** SynergyMaps er designet for å holde faktiske persondata utenfor git-repositoryet.
 
 - `templates/` og `docs/` - Committes til git (ingen personlige data)
-- `mitt-team/data/`, `mitt-team/profiles/`, `mitt-team/output/` - Ekskludert fra git (personlige data)
+- `teams/` - Hele mappen er ekskludert fra git (all personlig data)
 - Innhent alltid samtykke før du samler fødselsdata
 - Del aldri profiler uten tillatelse fra personen
 

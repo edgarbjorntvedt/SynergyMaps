@@ -1,15 +1,11 @@
 # SynergyMaps - Git Ignore
 
 # Faktiske team-data (ikke commit personlige data)
-# Matcher data/, profiles/, output/ i alle mapper (inkl. my-team/, mitt-prosjekt/, etc.)
-data/
-profiles/
-output/
-*.pdf
+# Hele teams/ mappen ekskluderes fra git
+teams/
 
-# Unntatt: templates skal committes
-!/templates/*/data/
-!/templates/*/profiles/
+# Unntatt: templates skal committes (inkl. data/ og profiles/ i templates/)
+!/templates/
 
 # Python
 __pycache__/

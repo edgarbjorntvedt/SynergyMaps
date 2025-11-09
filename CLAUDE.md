@@ -12,12 +12,12 @@ SynergyMaps/
 │   ├── data/team-members.md
 │   ├── profiles/00-innledning.md
 │   └── docs/ (profil-mal.md, team-prompts.md)
-└── docs/
-
-my-team/  (when you copy template)
-├── data/                        # IKKE I GIT - personlige data
-├── profiles/                    # IKKE I GIT - genererte profiler
-└── output/                      # IKKE I GIT - PDFer
+├── docs/
+└── teams/                       # IKKE I GIT - all personlig data
+    └── mitt-team/               # when you copy template
+        ├── data/                # personlige data
+        ├── profiles/            # genererte profiler
+        └── output/              # PDFer
 ```
 
 ## Privacy - CRITICAL
@@ -25,7 +25,7 @@ my-team/  (when you copy template)
 **This project handles sensitive personal data (birth information).**
 
 - ✅ `templates/` og `docs/` committes
-- ❌ `data/`, `profiles/`, `output/` committes ALDRI
+- ❌ `teams/` committes ALDRI (all personlig data)
 - Always obtain consent before collecting birth data
 - Never commit or share personal data
 
@@ -33,10 +33,10 @@ my-team/  (when you copy template)
 
 ```bash
 # 1. Copy template
-cp -r templates/utviklingsteam/ my-team/
+cp -r templates/utviklingsteam/ teams/mitt-team/
 
 # 2. Edit birth data
-nano my-team/data/team-members.md
+nano teams/mitt-team/data/team-members.md
 
 # 3. Generate profiles (follow docs/guide.md)
 

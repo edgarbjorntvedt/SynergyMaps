@@ -24,11 +24,11 @@ Du trenger:
 
 ## Steg 2: Kopier template
 
-Kopier template-mappen til ditt team-prosjekt:
+Kopier template-mappen til teams/ katalogen:
 
 ```bash
-cp -r templates/utviklingsteam/ mitt-team/
-cd mitt-team/
+cp -r templates/utviklingsteam/ teams/mitt-team/
+cd teams/mitt-team/
 ```
 
 Nå har du:
@@ -54,7 +54,7 @@ For hver person trenger du:
 
 ## Steg 4: Fyll ut team-members.md
 
-Rediger `mitt-team/data/team-members.md` og fyll ut for hvert teammedlem:
+Rediger `teams/mitt-team/data/team-members.md` og fyll ut for hvert teammedlem:
 
 ```markdown
 ## Person 1 - Tech Lead
@@ -79,7 +79,7 @@ Rediger `mitt-team/data/team-members.md` og fyll ut for hvert teammedlem:
 
 ### Enkel arbeidsflyt
 
-1. Naviger til team-katalogen: `cd mitt-team/`
+1. Naviger til team-katalogen: `cd teams/mitt-team/`
 2. Åpne `data/team-members.md`
 3. Finn seksjonen for personen du vil generere profil for
 4. Kjør `/clear` i Claude Code (viktig for unik profil!)
@@ -119,7 +119,7 @@ Jeg trenger en detaljert horoskopprofil for et utviklingsteam-medlem.
 
 ## Steg 6: Lag innledning
 
-Få Claude til å oppdatere `mitt-team/profiles/00-innledning.md` basert på teammedlemmene i `data/team-members.md`.
+Få Claude til å oppdatere `teams/mitt-team/profiles/00-innledning.md` basert på teammedlemmene i `data/team-members.md`.
 
 
 ## Steg 7: Generer PDF
@@ -149,7 +149,7 @@ Se [interpretation.md](interpretation.md) for veiledning om:
 **Personvern:**
 - Del aldri profiler uten samtykke
 - Hvis du deler prosjektet på git: Kun commit templates, IKKE faktiske data
-- `.gitignore` er satt opp til å ekskludere alle `data/`, `profiles/`, `output/` mapper
+- `.gitignore` er satt opp til å ekskludere hele `teams/` mappen
 
 ## Arbeidsflyt-diagram
 
