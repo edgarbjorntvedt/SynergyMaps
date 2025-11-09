@@ -4,6 +4,8 @@ Bruk denne malen når du skal lage nye horoskopprofiler for familiemedlemmer.
 
 ## SPESIELLE HENSYN FOR FAMILIEPROFILER
 
+**VIKTIG:** Familieprofiler er primært skrevet for foreldre å lese. Barneprofiler (0-18 år) er verktøy for foreldre til å forstå og støtte sine barn, ikke for barna selv å lese.
+
 ### Generelt fokus
 - Legg vekt på emosjonelle behov (Måne)
 - Fokuser på relasjons- og kommunikasjonsstil (Venus, Merkur)
@@ -267,25 +269,26 @@ Bruk denne malen når du skal lage nye horoskopprofiler for familiemedlemmer.
 
 ## Råd for Optimal Utfoldelse
 
-### For [Navn]: Personlig Vekst
+**For barneprofiler (0-18 år):** Alle råd er rettet til foreldrene om hvordan de kan støtte barnet.
+**For voksenprofiler:** Råd kan være til personen selv og/eller til resten av familien.
 
-[Kort avsnitt med konkret råd for personlig utvikling]
+### Hvordan Støtte [Navn]
 
-### For Familien: Støtte [Navn]s Vesen
-
-[Kort avsnitt med konkrete råd for hvordan familien kan støtte denne personen]
+[Kort avsnitt med konkrete råd:
+- For barn: Rettet til foreldre om hvordan de kan støtte barnets utvikling
+- For voksne: Hvordan familien kan støtte denne personen, eller personens egen vekst]
 
 ### Kommunikasjonstips
 
-[Kort avsnitt om hvordan man best kommuniserer med denne personen]
+[Kort avsnitt:
+- For barn: Hvordan foreldre best kommuniserer med barnet
+- For voksne: Hvordan man best kommuniserer med denne personen]
 
 ### Konfliktnavigering
 
-[Kort avsnitt om hvordan man best håndterer konflikter med denne personen]
-
-### [1-2 ytterligere relevante råd]
-
-[Korte avsnitt med konkrete råd basert på horoskopet]
+[Kort avsnitt:
+- For barn: Hvordan foreldre håndterer konflikter og grensesetting
+- For voksne: Hvordan man best håndterer konflikter med denne personen]
 
 ---
 
