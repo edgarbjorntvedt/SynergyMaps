@@ -1,3 +1,5 @@
+@../ai-config/instructions/claude.core.md
+
 # CLAUDE.md - SynergyMaps
 
 ## Project Overview
@@ -62,6 +64,13 @@ nano teams/mitt-team/data/team-members.md
 1. **Tools, not truths** - Astrology is for reflection, not determinism
 2. **Privacy first** - Always protect personal data
 3. **Respect individuals** - Analyses should be uplifting
+
+## Analysis Goals
+- Foster team understanding
+- Highlight synergies and challenges
+- Provide practical advice for collaboration
+- Support personal growth within team context
+- Save all analyses locally in the `teams` folder
 
 ---
 
