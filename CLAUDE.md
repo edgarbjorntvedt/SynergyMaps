@@ -1,5 +1,3 @@
-@../ai-config/instructions/claude.core.md
-
 # CLAUDE.md - SynergyMaps
 
 ## Project Overview
